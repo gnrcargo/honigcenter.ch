@@ -239,3 +239,70 @@ a {
   font-size: 0.9rem;
   opacity: 0.7;
 }
+
+/* ===== Shop Natale 2026 (ShopNatale.tsx) ===== */
+#natale, #shop, #ordine, #adotta { scroll-margin-top: 90px; }
+.hc-natale { background: linear-gradient(180deg, #fff 0%, var(--honey-light) 100%); }
+.hc-head { text-align: center; margin-bottom: 56px; }
+.hc-h2 { font-size: clamp(2.2rem, 5vw, 3.5rem); margin-bottom: 18px; }
+.hc-sub { font-size: 1.15rem; color: var(--text-muted); max-width: 760px; margin: 0 auto; }
+.hc-pill { display: inline-block; margin-bottom: 18px; padding: 8px 20px; border-radius: 50px; background: #1f4d2b; color: #fff; font-weight: 700; font-size: 0.9rem; }
+.hc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; }
+.hc-card { background: #fff; border-radius: var(--border-radius-lg); padding: 22px; box-shadow: var(--shadow-soft); border: 1px solid rgba(212,175,55,0.25); display: flex; flex-direction: column; }
+.hc-card-img { position: relative; height: 240px; border-radius: 16px; overflow: hidden; margin-bottom: 18px; background: var(--honey-light); }
+.hc-card-img img { width: 100%; height: 100%; object-fit: cover; }
+.hc-card-emoji { font-size: 2.4rem; line-height: 1; margin-bottom: 12px; }
+.hc-grid-sm { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.hc-grid-sm .hc-card { padding: 18px; }
+.hc-grid-sm .hc-card-title { font-size: 1.1rem; }
+.hc-grid-sm .hc-price { font-size: 1.3rem; }
+.hc-badge { position: absolute; top: 12px; left: 12px; background: var(--ruby-red); color: #fff; font-size: 0.78rem; font-weight: 700; padding: 5px 12px; border-radius: 50px; }
+.hc-card-title { font-size: 1.35rem; margin-bottom: 4px; }
+.hc-card-de { font-size: 0.78rem; color: var(--honey-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+.hc-card-desc { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 14px; }
+.hc-card-list { list-style: none; margin-bottom: 18px; font-size: 0.9rem; }
+.hc-card-list li { padding: 3px 0 3px 22px; position: relative; }
+.hc-card-list li::before { content: "🍯"; position: absolute; left: 0; font-size: 0.8rem; top: 4px; }
+.hc-card-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.hc-price { font-size: 1.6rem; font-weight: 800; color: var(--ruby-red); }
+.hc-qty { display: inline-flex; align-items: center; gap: 10px; background: var(--honey-light); border: 1px solid var(--honey-gold); border-radius: 50px; padding: 4px; }
+.hc-qty button { width: 36px; height: 36px; border-radius: 50%; border: none; background: var(--honey-gold); color: #fff; font-size: 1.2rem; font-weight: 700; cursor: pointer; }
+.hc-qty span { min-width: 22px; text-align: center; font-weight: 800; }
+.hc-qty-sm { gap: 6px; padding: 2px; }
+.hc-qty-sm button { width: 28px; height: 28px; font-size: 1rem; }
+.hc-aziende { margin-top: 48px; display: flex; gap: 24px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: var(--ruby-dark); color: #fff; padding: 32px; border-radius: var(--border-radius-lg); }
+.hc-aziende h3 { color: var(--honey-gold); font-size: 1.6rem; margin-bottom: 6px; }
+.hc-aziende p { opacity: 0.9; max-width: 620px; }
+.hc-order-wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: start; }
+.hc-order { background: var(--honey-light); border-radius: var(--border-radius-lg); padding: 32px; border: 1px solid rgba(212,175,55,0.35); }
+.hc-empty { color: var(--text-muted); font-size: 1.05rem; }
+.hc-empty a { color: var(--ruby-red); font-weight: 700; text-decoration: underline; }
+.hc-lines { list-style: none; margin: 10px 0 20px; }
+.hc-lines li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px dashed rgba(107,90,75,0.25); }
+.hc-line-right { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; white-space: nowrap; }
+.hc-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+.hc-toggle button { padding: 12px; border-radius: 14px; border: 2px solid rgba(212,175,55,0.4); background: #fff; font: inherit; font-weight: 600; cursor: pointer; color: var(--text-main); }
+.hc-toggle button.on { border-color: var(--honey-gold); background: var(--ruby-dark); color: #fff; }
+.hc-totals > div { display: flex; justify-content: space-between; padding: 4px 0; }
+.hc-total { font-size: 1.35rem; font-weight: 800; color: var(--ruby-red); border-top: 2px solid var(--honey-gold); margin-top: 6px; padding-top: 10px !important; }
+.hc-hint { font-size: 0.85rem; color: var(--text-muted); margin: 4px 0; }
+.hc-form { display: grid; gap: 14px; margin: 22px 0; }
+.hc-form label { display: grid; gap: 6px; font-weight: 600; font-size: 0.95rem; }
+.hc-form input { padding: 13px 16px; border-radius: 12px; border: 1.5px solid rgba(107,90,75,0.25); font: inherit; font-weight: 400; background: #fff; width: 100%; }
+.hc-form input:focus { outline: none; border-color: var(--honey-gold); }
+.hc-opt { font-weight: 400; color: var(--text-muted); font-size: 0.85rem; }
+.hc-send { width: 100%; padding: 18px; font-size: 1.1rem; }
+.hc-send:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
+.hc-twint { background: #000; color: #fff; border-radius: var(--border-radius-lg); padding: 32px; position: sticky; top: 110px; }
+.hc-twint h3 { color: #fff; font-size: 1.6rem; margin-bottom: 14px; }
+.hc-twint-logo { display: inline-block; font-weight: 800; letter-spacing: 2px; background: #fff; color: #000; padding: 4px 12px; border-radius: 6px; margin-bottom: 14px; }
+.hc-twint ol { padding-left: 20px; display: grid; gap: 10px; }
+.hc-twint-num { display: block; margin-top: 6px; background: #fff; color: #000; border: none; border-radius: 10px; padding: 10px 14px; font: inherit; font-size: 1.3rem; font-weight: 800; cursor: pointer; }
+.hc-done { margin-top: 22px; background: var(--honey-gold); color: #000; border-radius: 14px; padding: 16px 18px; }
+.hc-cartbar { position: fixed; left: 16px; right: 100px; bottom: 30px; z-index: 999; background: var(--ruby-dark); color: #fff; text-align: center; padding: 16px; border-radius: 50px; font-weight: 700; box-shadow: 0 10px 30px rgba(0,0,0,0.25); max-width: 520px; }
+@media (max-width: 860px) {
+  .hc-order-wrap { grid-template-columns: 1fr; }
+  .hc-twint { position: static; }
+  .section-padding { padding: 72px 0; }
+  .hc-order, .hc-twint { padding: 22px; }
+}

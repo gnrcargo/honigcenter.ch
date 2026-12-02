@@ -1,6 +1,7 @@
 "use client";
 
 import Script from "next/script";
+import ShopNatale from "./ShopNatale";
 
 export default function Home() {
   // Configurazione JSON-LD per la Generative Engine Optimization (GEO)
@@ -38,41 +39,6 @@ export default function Home() {
     "description": "Premium Swiss Honey from Ticino. Artisanal production, cold-extracted, 100% pure. Discover the authentic taste of the Alps."
   };
 
-  const products = [
-    {
-      id: "acacia",
-      name: "Miele di Acacia Premium",
-      nameDe: "Premium Akazienhonig",
-      desc: "Cristallino, dolce e delicato. Perfetto per dolcificare senza alterare i sapori.",
-      price: "24.00",
-      img: "/images/vasetti_miele.jpg"
-    },
-    {
-      id: "bosco",
-      name: "Miele di Bosco (Melata)",
-      nameDe: "Waldhonig",
-      desc: "Gusto intenso, ambrato scuro e ricco di sali minerali. Forza e natura pura.",
-      price: "28.00",
-      img: "/images/vasetti_miele.jpg"
-    },
-    {
-      id: "castagno",
-      name: "Miele di Castagno",
-      nameDe: "Kastanienhonig",
-      desc: "Deciso e leggermente amarognolo. L'anima delle selve castanili ticinesi.",
-      price: "26.00",
-      img: "/images/vasetti_miele.jpg"
-    },
-    {
-      id: "millefiori",
-      name: "Millefiori delle Alpi",
-      nameDe: "Alpenblütenhonig",
-      desc: "Un bouquet di profumi alpini in ogni vasetto. Ricco e aromatico.",
-      price: "22.00",
-      img: "/images/vasetti_miele.jpg"
-    }
-  ];
-
   return (
     <>
       <Script
@@ -101,10 +67,9 @@ export default function Home() {
               <p style={{ fontSize: '1.3rem', marginBottom: '45px', color: 'var(--text-muted)', maxWidth: '600px' }}>
                 Dalle api delle Alpi ticinesi direttamente alla tua tavola. Puro, artigianale, estrato a freddo da <strong>Mehmet</strong>.
               </p>
-              <div style={{ display: 'flex', gap: '25px' }}>
-                <a href="#shop" className="btn btn-primary" style={{ padding: '18px 40px', fontSize: '1.1rem' }}>Sfoglia il Catalogo</a>
-                <a href="#adotta" className="btn glass-panel" style={{ padding: '18px 40px', fontSize: '1.1rem', color: 'var(--ruby-red)' }}>Adotta un Alveare</a>
-              </div>
+              <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
+                <a href="#natale" className="btn btn-primary" style={{ padding: '18px 40px', fontSize: '1.1rem' }}>🎄 Cesti di Natale</a>
+                <a href="#shop" className="btn glass-panel" style={{ padding: '18px 40px', fontSize: '1.1rem', color: 'var(--ruby-red)' }}>Miele da CHF 12.50</a>              </div>
             </div>
             <div className="hero-image animate-fade-in delay-1 honey-float">
               <div style={{ position: 'relative' }}>
@@ -279,32 +244,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SHOP SECTION - THE CATALOG */}
-        <section id="shop" className="section-padding" style={{ background: 'var(--honey-light)' }}>
-          <div className="container">
-            <div style={{ textAlign: 'center', marginBottom: '80px' }}>
-              <h2 style={{ fontSize: '3.5rem', marginBottom: '20px' }}>Il Nostro <span className="text-gradient">Shop Online</span></h2>
-              <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)' }}>Spedizione in 24/48h in tutta la Svizzera. Twint & Carte accettate.</p>
-            </div>
-            
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '40px' }}>
-              {products.map((p) => (
-                <div key={p.id} className="product-card glass-panel animate-fade-in" style={{ padding: '25px', textAlign: 'left', background: '#fff' }}>
-                  <div style={{ height: '280px', marginBottom: '20px', borderRadius: '15px', overflow: 'hidden' }}>
-                      <img src={p.img} alt={p.name} style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.5s' }} className="product-img" />
-                  </div>
-                  <h3 style={{ fontSize: '1.4rem', marginBottom: '5px' }}>{p.name}</h3>
-                  <p style={{ fontSize: '0.8rem', color: 'var(--honey-gold)', fontWeight: 'bold', marginBottom: '15px', textTransform: 'uppercase', letterSpacing: '1px' }}>{p.nameDe}</p>
-                  <p style={{ fontSize: '0.95rem', color: 'var(--text-muted)', marginBottom: '25px', minHeight: '60px' }}>{p.desc}</p>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                    <span style={{ fontSize: '1.6rem', fontWeight: '800', color: 'var(--ruby-red)' }}>CHF {p.price}</span>
-                    <a href={`https://wa.me/41786571066?text=Ciao%20Mehmet,%20vorrei%20ordinare%20il%20${p.name}`} className="btn btn-primary btn-sm">Ordina ora</a>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* SHOP: CESTI DI NATALE + MIELE (listino) + ORDINE TWINT */}
+        <ShopNatale />
 
         {/* ADOPT A BEEHIVE - THE BIG VOLUME OBJECTIVE */}
         <section id="adotta" className="section-padding" style={{ position: 'relative', overflow: 'hidden' }}>

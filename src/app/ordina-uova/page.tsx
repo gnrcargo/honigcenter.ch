@@ -18,7 +18,7 @@ export default function OrdinaUova() {
   const buildWhatsAppUrl = () => {
     const noteText = note.trim() ? note.trim() : "nessuna";
     const msg = `Ciao! Vorrei ordinare ${qty} uova fresche. Note: ${noteText}`;
-    return `https://wa.me/41791234567?text=${encodeURIComponent(msg)}`;
+    return `https://wa.me/41786571066?text=${encodeURIComponent(msg)}`;
   };
 
   return (
@@ -217,7 +217,7 @@ export default function OrdinaUova() {
             Scriveteci — siamo felici di raccontarvi il nostro lavoro
           </p>
           <a
-            href="https://wa.me/41791234567"
+            href="https://wa.me/41786571066"
             target="_blank"
             rel="noopener noreferrer"
             style={{

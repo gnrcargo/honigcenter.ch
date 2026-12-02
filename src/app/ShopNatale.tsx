@@ -167,7 +167,7 @@ const CESTI: Prodotto[] = [
     nomeDe: "Wabenhonig & Tee",
     desc: "Il miele come esce dall'arnia: un favo intero da tagliare a tavola, con tè e nocciole.",
     prezzo: 52,
-    img: "/images/favi_vasetti.jpg",
+    img: "/images/favo_scatola.jpg",
     badge: "Novità",
     contenuto: ["Miele in favo 1 kg", "1 tè invernale Antep Gourmet 100 g", "Nocciole", "Cassetta in legno decorata"],
   },

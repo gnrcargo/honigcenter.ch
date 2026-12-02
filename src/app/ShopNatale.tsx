@@ -4,13 +4,13 @@ import { useMemo, useState } from "react";
 
 // ============================================================
 // LISTINO HONIGCENTER (listino ufficiale di Mehmet, valido dal 23.10.2020)
-// Miele 1 kg CHF 25 → vasetto 500 g CHF 12.50. Spedizione gratuita.
+// Miele 1 kg CHF 25 → vasetto 500 g CHF 12.50. Consegna gratis da CHF 70 (sotto: CHF 9).
 // Per cambiare un prezzo: modificare SOLO queste liste.
 // ============================================================
 const WHATSAPP = "41786571066";
 const TWINT_NUMERO = "078 657 10 66"; // TWINT privato di Mehmet
-const SPEDIZIONE_CHF = 0; // listino: spedizione gratuita (mettere es. 9 per farla pagare)
-const SPEDIZIONE_GRATIS_DA = 0; // con SPEDIZIONE_CHF > 0: gratis da questo importo
+const SPEDIZIONE_CHF = 9; // Posta Svizzera, pacco (ordini sotto CHF 70)
+const SPEDIZIONE_GRATIS_DA = 70; // regola di Mehmet 2/12: consegna gratis da CHF 70
 
 type Prodotto = {
   id: string;
@@ -290,7 +290,7 @@ export default function ShopNatale() {
             </h2>
             <p className="hc-sub">
               Miele delle nostre arnie: vasetto da 500 g, 1 kg, favo e miele con polline.{" "}
-              <strong>Consegna gratuita:</strong> nel Luganese a domicilio in giornata, in tutta la Svizzera
+              <strong>Consegna gratis da CHF 70</strong> (sotto CHF 9): nel Luganese a domicilio in giornata, in tutta la Svizzera
               entro 3 giorni lavorativi. Oppure ritiro a Canobbio. Pagamento con TWINT.
             </p>
           </div>
@@ -434,7 +434,7 @@ export default function ShopNatale() {
                 </button>
               </li>
               <li>Nel messaggio TWINT scrivi il numero d&apos;ordine.</li>
-              <li>Consegna gratuita: nel Luganese in giornata, in Svizzera entro 3 giorni lavorativi.</li>
+              <li>Consegna gratis da CHF 70: nel Luganese in giornata, in Svizzera entro 3 giorni lavorativi.</li>
             </ol>
             {ordine && (
               <div className="hc-done">

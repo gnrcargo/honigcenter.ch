@@ -107,7 +107,7 @@ const CESTI: Prodotto[] = [
     nomeDe: "Gourmet-Festkorb",
     desc: "Il regalo grande: miele, pistacchi di Antep, albicocche di Malatya e due tè Antep Gourmet.",
     prezzo: 59,
-    img: "/images/te_antep_gruppo.jpg",
+    img: "/images/cesto_gourmet_collage.jpg",
     contenuto: [
       "Miele 1 kg (2 vasetti da 500 g)",
       "Pistacchi di Antep e albicocche secche di Malatya",

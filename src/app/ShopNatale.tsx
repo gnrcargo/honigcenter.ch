@@ -189,8 +189,12 @@ export default function ShopNatale() {
       (consegna === "spedizione" ? `Spedire a: ${indirizzo.trim()}\n` : `Ritiro a Canobbio\n`) +
       (note.trim() ? `Note: ${note.trim()}\n` : "") +
       `\nPago con TWINT al ${TWINT_NUMERO} (riferimento ${numero}).`;
+    // da quale annuncio arriva il cliente (link con ?utm_source=meta&utm_content=01)
+    const qs = new URLSearchParams(window.location.search);
+    const fonte = [qs.get("utm_source"), qs.get("utm_content")].filter(Boolean).join("-");
+    const msgFinale = fonte ? `${msg}\n(da: ${fonte})` : msg;
     setOrdine({ numero, totale });
-    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msgFinale)}`, "_blank", "noopener,noreferrer");
   };
 
   const copiaNumero = async () => {
